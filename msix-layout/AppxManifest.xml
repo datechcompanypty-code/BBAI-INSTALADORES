@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap rescap">
+
+  <Identity
+    Name="DanielManualFloresJaen.BibliotecaMinisterialIA"
+    Publisher="CN=REEMPLACE-CON-SU-PUBLISHER-DE-MICROSOFT-PARTNER-CENTER"
+    Version="1.0.0.0"
+    ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>Biblioteca Ministerial IA</DisplayName>
+    <PublisherDisplayName>Daniel Manual Flores Jaén</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+    <Description>Una herramienta de inteligencia artificial diseñada para apoyar el estudio bíblico, la preparación de sermones, la enseñanza cristiana y el desarrollo ministerial.</Description>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.22621.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="es" />
+    <Resource Language="es-419" />
+  </Resources>
+
+  <Applications>
+    <Application Id="BibliotecaMinisterialIA" Executable="BibliotecaMinisterialIA.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="Biblioteca Ministerial IA"
+        Description="Estudio bíblico, sermones y enseñanza cristiana con IA."
+        BackgroundColor="#1E3A5F"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile
+          Wide310x150Logo="Assets\Wide310x150Logo.png"
+          Square310x310Logo="Assets\Square310x310Logo.png"
+          ShortName="Biblioteca IA">
+          <uap:ShowNameOnTiles>
+            <uap:ShowOn Tile="square150x150Logo" />
+          </uap:ShowNameOnTiles>
+        </uap:DefaultTile>
+        <uap:SplashScreen Image="Assets\SplashScreen.png" BackgroundColor="#1E3A5F" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>
